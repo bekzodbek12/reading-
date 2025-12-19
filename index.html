@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>IELTS Reading - Passage 1 (CDI Version)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f6f9;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background: #00264d;
+      color: white;
+    }
+    #timer {
+      font-weight: bold;
+      font-size: 18px;
+    }
+    .container {
+      display: flex;
+      height: calc(100vh - 50px);
+    }
+    .passage {
+      width: 50%;
+      padding: 20px;
+      overflow-y: auto;
+      border-right: 2px solid #ddd;
+      background: white;
+    }
+    .questions {
+      width: 50%;
+      padding: 20px;
+      overflow-y: auto;
+      background: #fdfdfd;
+    }
+    h2 {
+      margin-top: 0;
+    }
+    .question {
+      margin-bottom: 15px;
+    }
+    input[type="text"] {
+      width: 200px;
+      padding: 5px;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 15px;
+      border: none;
+      background: #0066cc;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #004d99;
+    }
+    .correct { color: green; font-weight: bold; }
+    .incorrect { color: red; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>IELTS Reading Test</h1>
+    <div id="timer">20:00</div>
+  </header>
+
+  <div class="container">
+    <!-- LEFT SIDE: PASSAGE -->
+    <div class="passage">
+        <p>The modern scientific age in Antarctica really began with the introduction of aircraft in
+        the 1920s. Aircraft transformed the possibilities of exploring the frozen continent around
+        the South Pole, because before that Antarctic travel had been limited to the use of dogteams
+        pulling sledges. A plane could survey thousands of square kilometres an hour,
+        equivalent to a whole summer's work using previous techniques. However, the first
+        planes in Antarctica. such as the Lockheed Vega and the Ford Trimotor, were unreliable
+        in freezing conditions. This made polar flying particularly hazardous, since there was
+        little chance of rescue if a plane was forced down in a remote region.</p>
+
+        <p>It was in 1928 that Herbert Wilkins hoped to make the first flight in Antarctica, attempting
+        to cross the continent. A further attempt in 1930 was also unsuccessful, but Wilkins'
+        aerial photographs seemed to show that the Antarctic Peninsula was in fact an island,
+        not part of the continent as had previously been thought. This new theory caused some
+        excitement among geographers and cartographers. However. the British Grahamland
+        Expedition of 1934-37 proved conclusively that the Antarctic Peninsula was attached to
+        the rest of the continent.</p>
+       <p> In 1929, the famous American pilot Richard Byrd flew over the South Pole, and another
+        American, Lincoln Ellsworth, made a successful Antarctic flight in 1935. Although
+        Ellsworth claimed a sector of the continent for the USA, the American government did
+        not follow it up. In 1938, the German explorer, Alfred Ritscher, led an expedition south
+        across the sea Once Antarctica was reached, the aircraft that had been stored in pieces
+        on the ship's deck was reconstructed. The aeroplane was then launched and used to
+        stake a claim to one section of Antarctica by dropping thousands of tiny flags from the
+        air.</p>
+        <p>A significant motivation behind many Antarctic expeditions right up to the 1940s was
+        simply the spirit of adventure. Many of these expeditions had a large measure of private
+        funding, and often the subsequent book about the expedition was a means of clearing
+        debts ihcurred. The vast majority of Antarctic expeditions since 1940 have been funded
+        by governments. usually for political reasons and scientific research.</p>
+       <p>The setting up of the Research and Development Committee in Britain was a significant
+        development in the history of science in the Antarctic. The Committee's report,
+        published in 1920, focused particularly on the sea that circles the Antarctic continent.
+        The report proposed detailed scientific investigations of the physiology and behaviour of
+        the whales inhabiting the region. As a result, a shore station at Grytviken on the island
+        of South Georgia near Antarctica was occupied by scientists for six years. In addition,
+        three research ships were commissioned. They travelled through the Southern Ocean
+        all year, esearching physical and chemical oceanography. The high quality of the
+        specimens and data collected by scientists produced nearly 40 large volumes of
+        reports. This entire project came to be known as the Discovery Investigations. The costs
+        of the Discovery. Investigations were completely covered by the proceeds of a tax that
+        was placed on whaling businesses operating in the area.</p> 
+       <p> It was in 1875 that the idea of international scientific collaboration at the poles was first
+        proposed, with the aim of collecting valuable data. The result was the first Polar Year in
+        1882-83. A second Polar Year was organised 50 years later, involving 44 nations and
+        scientific bodies. Both of these Polar Years had been timed to coincide with a period
+        when the sun was at its lowest level of activity, in order to monitor the impact this had.
+        So much interest was aroused by this process that a third Polar Year was organised 25
+        years later. In 1951 it was decided that this scientific programme should be expanded to
+        cover the globe. This new project was renamed the International Geophysical Year
+        (IGY). Antarctica was chosen as an area for particular attention because of its important
+        influence on global weather. Throughout this period, politics were kept firmly in the
+        background.</p>
+       <p> The IGY took place in 1957-58 and it was during this period that the last great Antarctic
+        journey was accomplished. Dr Vivian Fuchs' privately-funded Trans Antarctic Expedition
+        finally achieved what the explorer Ernest Shackleton had first set out to do in 1914.
+        Driving modified tractors, Fuchs' team traversed Antarctica from coast to coast in 99
+        days and covered 2,180 miles or roughly 3,500 kilometres. But there were scientific
+        objectives as well. because the expedition's measurements allowed the first estimates
+        to be made of the volume of ice that existed across the whole continent. So successful
+        was the IGY that it was extended for a further year in order to promote Antarctic
+        science. It also led directly to the signing of a treaty by members of the international
+        community to regulate human conduct in Antarctica over the years ahead.</p>
+      <!-- you can paste FULL passage here -->
+    </div>
+
+    <!-- RIGHT SIDE: QUESTIONS -->
+    <div class="questions">
+      <h2>Questions 1-6</h2>
+      <p>TRUE / FALSE / NOT GIVEN</p>
+      <div class="question">1. Until the 1920s, humans relied on animals to explore Antarctica. 
+        <input type="text" id="q1">
+      </div>
+      <div class="question">2. Herbert Wilkins failed to fly across the Antarctic continent in 1928.
+        <input type="text" id="q2">
+      </div>
+      <div class="question">3. The expedition of 1934-37 confirmed a new theory about the Antarctic Peninsula.
+        <input type="text" id="q3">
+      </div>
+      <div class="question">4. Lincoln Ellsworth was influenced by the flight of Richard Byrd.
+        <input type="text" id="q4">
+      </div>
+      <div class="question">5. The government of the USA claimed part of Antarctica in 1935.
+        <input type="text" id="q5">
+      </div>
+      <div class="question">6. After 1940, nations rather than individuals paid for most Antarctic expeditions.
+        <input type="text" id="q6">
+      </div>
+
+      <h2>Questions 7-13</h2>
+      <p>Write ONE WORD ONLY.</p>
+      <div class="question">7. Several <input type="text" id="q7"> were used for research.</div>
+      <div class="question">8. Local companies paid a <input type="text" id="q8">.</div>
+      <div class="question">9. The first Polar Years studied the effects of the <input type="text" id="q9">.</div>
+      <div class="question">10. Antarctica affects the world's <input type="text" id="q10">.</div>
+      <div class="question">11. Fuchs crossed Antarctica using modified <input type="text" id="q11">.</div>
+      <div class="question">12. The total amount of <input type="text" id="q12"> was measured.</div>
+      <div class="question">13. IGY led to a <input type="text" id="q13"> to control Antarctica's future.</div>
+
+      <button onclick="checkAnswers()">Check Answers</button>
+      <div id="results"></div>
+    </div>
+  </div>
+
+  <script>
+    // Countdown timer
+    let time = 20 * 60; // 20 minutes
+    let timerElement = document.getElementById("timer");
+    setInterval(function () {
+      let minutes = Math.floor(time / 60);
+      let seconds = time % 60;
+      timerElement.textContent =
+        (minutes < 10 ? "0" : "") + minutes + ":" +
+        (seconds < 10 ? "0" : "") + seconds;
+      if (time > 0) time--;
+    }, 1000);
+
+    // // Correct answers
+    // const answers = {
+    //   q1: "TRUE",
+    //   q2: "TRUE",
+    //   q3: "FALSE",
+    //   q4: "NOT GIVEN",
+    //   q5: "FALSE",
+    //   q6: "TRUE",
+    //   q7: "ships",
+    //   q8: "tax",
+    //   q9: "sun",
+    //   q10: "weather",
+    //   q11: "tractors",
+    //   q12: "ice",
+    //   q13: "treaty"
+    // };
+
+    // // Check answers
+    // function checkAnswers() {
+    //   let resultsDiv = document.getElementById("results");
+    //   resultsDiv.innerHTML = "";
+    //   for (let key in answers) {
+    //     let userAns = document.getElementById(key).value.trim().toUpperCase();
+    //     let correctAns = answers[key].toUpperCase();
+    //     if (userAns === correctAns) {
+    //       resultsDiv.innerHTML += `<p>${key.toUpperCase()}: <span class="correct">Correct</span></p>`;
+    //     } else {
+    //       resultsDiv.innerHTML += `<p>${key.toUpperCase()}: <span class="incorrect">Wrong</span> (Correct: ${answers[key]})</p>`;
+    //     }
+    //   }
+    // }
+  </script>
+</body>
+</html>
